@@ -2580,7 +2580,7 @@ Books on general-purpose programming that don't focus on a specific language are
 * [The Art of XSD](https://assets.red-gate.com/community/books/the-art-of-xsd.pdf) - Jacob Sebastian (PDF)
 * [The Best of SQLServerCentral.com Vol 7](https://assets.red-gate.com/community/books/BestofSSC7.pdf) (PDF)
 * [The Redgate Guide to SQL Server Team-based Development](https://assets.red-gate.com/community/books/redgate-guide-sql-server-development.pdf) - Phil Factor, Grant Fritchey, Alex Kuznetsov, Mladen Prajdić (PDF)
-* [Troubleshooting SQL Server: A Guide for the Accidental DBA](http://www.red-gate.com/community/books/accidental-dba) - Jonathan Kehayias, Ted Krueger (PDF)
+* [Troubleshooting SQL Server: A Guide for the Accidental DBA](https://assets.red-gate.com/community/books/troubleshooting-sql-server-accidental-dba.pdf) - Jonathan Kehayias, Ted Krueger (PDF)
 
 
 ### Standard ML
