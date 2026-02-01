@@ -2579,7 +2579,7 @@ Books on general-purpose programming that don't focus on a specific language are
 * [SQL Server Transaction Log Management](http://www.red-gate.com/community/books/sql-server-transaction-log-management) - Tony Davis, Gail Shaw (PDF)
 * [The Art of SQL Server FILESTREAM](https://assets.red-gate.com/community/books/art-of-ss-filestream.pdf) - Jacob Sebastian, Sven Aelterman (PDF)
 * [The Art of XSD](https://assets.red-gate.com/community/books/the-art-of-xsd.pdf) - Jacob Sebastian (PDF)
-* [The Best of SQLServerCentral.com Vol 7](https://www.red-gate.com/library/the-best-of-sqlservercentral-com-vol-7) (PDF)
+* [The Best of SQLServerCentral.com Vol 7](https://assets.red-gate.com/community/books/BestofSSC7.pdf) (PDF)
 * [The Redgate Guide to SQL Server Team-based Development](https://www.red-gate.com/library/the-redgate-guide-to-sql-server-team-based-development) - Phil Factor, Grant Fritchey, Alex Kuznetsov, Mladen Prajdić (PDF)
 * [Troubleshooting SQL Server: A Guide for the Accidental DBA](http://www.red-gate.com/community/books/accidental-dba) - Jonathan Kehayias, Ted Krueger (PDF)
 
