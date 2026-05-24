@@ -2577,7 +2577,7 @@ Books on general-purpose programming that don't focus on a specific language are
 * [SQL Server Stumpers Vol.5](https://assets.red-gate.com/community/books/ssc-stumpers-v5.pdf) (PDF)
 * [SQL Server Tacklebox](https://assets.red-gate.com/community/books/sql-server-tacklebox-ebook.pdf) - Rodney Landrum (PDF)
 * [SQL Server Transaction Log Management](https://assets.red-gate.com/community/books/transaction-log-management.pdf) - Tony Davis, Gail Shaw (PDF)
-* [The Art of SQL Server FILESTREAM](http://www.red-gate.com/community/books/art-of-filestream) - Jacob Sebastian, Sven Aelterman (PDF)
+* [The Art of SQL Server FILESTREAM](https://assets.red-gate.com/community/books/art-of-ss-filestream.pdf) - Jacob Sebastian, Sven Aelterman (PDF)
 * [The Art of XSD](https://www.red-gate.com/library/the-art-of-xsd) - Jacob Sebastian (PDF)
 * [The Best of SQLServerCentral.com Vol 7](https://www.red-gate.com/library/the-best-of-sqlservercentral-com-vol-7) (PDF)
 * [The Redgate Guide to SQL Server Team-based Development](https://www.red-gate.com/library/the-redgate-guide-to-sql-server-team-based-development) - Phil Factor, Grant Fritchey, Alex Kuznetsov, Mladen Prajdić (PDF)
